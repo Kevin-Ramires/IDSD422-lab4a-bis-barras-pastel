@@ -1,6 +1,8 @@
 # Informe — Barras y pastel: reporte para gerencia (Práctica 4a-bis)
 
 **Para:** Gerencia de RetailAndina S.A. · **De:** Equipo de Business Intelligence (kevin Chushig)· **Fecha:** 10/12/2026
+**Repositorio:** https://github.com/Kevin-Ramires/IDSD422-lab4a-bis-barras-pastel · 
+**Código:** scripts/practica_barras_pastel.py
 
 ## Resumen ejecutivo
 
@@ -85,3 +87,5 @@ Sierra tiene más días (168 frente a 112, base días), pero Costa vende más po
 - [x] Cada gráfico tiene 2–3 líneas de interpretación con cifras.
 - [x] El código corre desde la raíz del repositorio.
 - [x] Los gráficos están guardados en `figuras/`.
+
+*Uso de IA: se usó Muse como apoyo para el código y la redacción; los resultados se verificaron ejecutando el script en Google Colab.*
